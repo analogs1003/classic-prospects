@@ -5372,16 +5372,24 @@
       "starts": 2,
       "wins": 1
     },
-    "2024106488": {
+    "2024106378": {
       "rank": 32,
       "sex_rank": 11,
+      "score": 40,
+      "race_status": "重賞・OP好走",
+      "starts": 3,
+      "wins": 1
+    },
+    "2024106488": {
+      "rank": 33,
+      "sex_rank": 12,
       "score": 39,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106175": {
-      "rank": 32,
+      "rank": 33,
       "sex_rank": 22,
       "score": 39,
       "race_status": "新馬・未勝利勝馬",
@@ -5389,23 +5397,23 @@
       "wins": 1
     },
     "2024106349": {
-      "rank": 32,
-      "sex_rank": 11,
+      "rank": 33,
+      "sex_rank": 12,
       "score": 39,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106164": {
-      "rank": 32,
-      "sex_rank": 11,
+      "rank": 33,
+      "sex_rank": 12,
       "score": 39,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106471": {
-      "rank": 36,
+      "rank": 37,
       "sex_rank": 23,
       "score": 38,
       "race_status": "重賞・OP好走",
@@ -5413,31 +5421,31 @@
       "wins": 1
     },
     "2024106181": {
-      "rank": 37,
-      "sex_rank": 14,
+      "rank": 38,
+      "sex_rank": 15,
       "score": 37,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024107148": {
-      "rank": 38,
-      "sex_rank": 15,
+      "rank": 39,
+      "sex_rank": 16,
       "score": 36,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106674": {
-      "rank": 38,
-      "sex_rank": 15,
+      "rank": 39,
+      "sex_rank": 16,
       "score": 36,
       "race_status": "新馬・未勝利勝馬",
       "starts": 4,
       "wins": 1
     },
     "2024106452": {
-      "rank": 38,
+      "rank": 39,
       "sex_rank": 24,
       "score": 36,
       "race_status": "新馬・未勝利勝馬",
@@ -5445,7 +5453,7 @@
       "wins": 1
     },
     "2024106314": {
-      "rank": 38,
+      "rank": 39,
       "sex_rank": 24,
       "score": 36,
       "race_status": "新馬・未勝利勝馬",
@@ -5453,7 +5461,7 @@
       "wins": 1
     },
     "2024105816": {
-      "rank": 42,
+      "rank": 43,
       "sex_rank": 26,
       "score": 34,
       "race_status": "新馬・未勝利勝馬",
@@ -5461,31 +5469,31 @@
       "wins": 1
     },
     "2024106690": {
-      "rank": 42,
-      "sex_rank": 17,
+      "rank": 43,
+      "sex_rank": 18,
       "score": 34,
       "race_status": "新馬・未勝利勝馬",
       "starts": 2,
       "wins": 1
     },
     "2024106618": {
-      "rank": 42,
-      "sex_rank": 17,
+      "rank": 43,
+      "sex_rank": 18,
       "score": 34,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024104953": {
-      "rank": 42,
-      "sex_rank": 17,
+      "rank": 43,
+      "sex_rank": 18,
       "score": 34,
       "race_status": "重賞・OP好走",
       "starts": 3,
       "wins": 1
     },
     "2024106662": {
-      "rank": 42,
+      "rank": 43,
       "sex_rank": 26,
       "score": 34,
       "race_status": "新馬・未勝利勝馬",
@@ -5493,7 +5501,7 @@
       "wins": 1
     },
     "2024106455": {
-      "rank": 47,
+      "rank": 48,
       "sex_rank": 28,
       "score": 33,
       "race_status": "重賞・OP好走",
@@ -5501,7 +5509,7 @@
       "wins": 1
     },
     "2024102281": {
-      "rank": 48,
+      "rank": 49,
       "sex_rank": 29,
       "score": 30,
       "race_status": "重賞・OP好走",
@@ -5509,7 +5517,7 @@
       "wins": 1
     },
     "2024104696": {
-      "rank": 48,
+      "rank": 49,
       "sex_rank": 29,
       "score": 30,
       "race_status": "重賞・OP好走",
@@ -5517,15 +5525,15 @@
       "wins": 1
     },
     "2024104587": {
-      "rank": 48,
-      "sex_rank": 20,
+      "rank": 49,
+      "sex_rank": 21,
       "score": 30,
       "race_status": "重賞・OP好走",
       "starts": 2,
       "wins": 1
     },
     "2024106369": {
-      "rank": 51,
+      "rank": 52,
       "sex_rank": 31,
       "score": 29,
       "race_status": "出走済(未勝利)",
@@ -5533,7 +5541,7 @@
       "wins": 0
     },
     "2024107248": {
-      "rank": 52,
+      "rank": 53,
       "sex_rank": 32,
       "score": 28,
       "race_status": "重賞・OP好走",
@@ -5541,343 +5549,359 @@
       "wins": 1
     },
     "2024105897": {
-      "rank": 53,
+      "rank": 54,
       "sex_rank": 33,
       "score": 26,
       "race_status": "出走済(未勝利)",
       "starts": 3,
       "wins": 0
     },
-    "2024107009": {
+    "2024106622": {
       "rank": 54,
-      "sex_rank": 34,
+      "sex_rank": 33,
+      "score": 26,
+      "race_status": "出走済(未勝利)",
+      "starts": 2,
+      "wins": 0
+    },
+    "2024107009": {
+      "rank": 56,
+      "sex_rank": 35,
       "score": 24,
       "race_status": "重賞・OP好走",
       "starts": 3,
       "wins": 1
     },
     "2024106538": {
-      "rank": 54,
-      "sex_rank": 34,
+      "rank": 56,
+      "sex_rank": 35,
       "score": 24,
       "race_status": "重賞・OP好走",
       "starts": 2,
       "wins": 1
     },
     "2024106168": {
-      "rank": 56,
-      "sex_rank": 21,
+      "rank": 58,
+      "sex_rank": 22,
       "score": 23,
       "race_status": "新馬・未勝利勝馬",
       "starts": 2,
       "wins": 1
     },
     "2024105648": {
-      "rank": 56,
-      "sex_rank": 21,
+      "rank": 58,
+      "sex_rank": 22,
       "score": 23,
       "race_status": "新馬・未勝利勝馬",
       "starts": 3,
       "wins": 1
     },
     "2024106694": {
-      "rank": 56,
-      "sex_rank": 21,
+      "rank": 58,
+      "sex_rank": 22,
       "score": 23,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106422": {
-      "rank": 56,
-      "sex_rank": 36,
+      "rank": 58,
+      "sex_rank": 37,
       "score": 23,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106313": {
-      "rank": 56,
-      "sex_rank": 36,
+      "rank": 58,
+      "sex_rank": 37,
       "score": 23,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106624": {
-      "rank": 56,
-      "sex_rank": 36,
+      "rank": 58,
+      "sex_rank": 37,
       "score": 23,
       "race_status": "出走済(未勝利)",
       "starts": 3,
       "wins": 0
     },
     "2024106558": {
-      "rank": 62,
-      "sex_rank": 39,
+      "rank": 64,
+      "sex_rank": 40,
       "score": 21,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106368": {
-      "rank": 62,
-      "sex_rank": 39,
+      "rank": 64,
+      "sex_rank": 40,
       "score": 21,
       "race_status": "出走済(未勝利)",
       "starts": 2,
       "wins": 0
     },
-    "2024106655": {
+    "2024106524": {
       "rank": 64,
-      "sex_rank": 41,
+      "sex_rank": 40,
+      "score": 21,
+      "race_status": "出走済(未勝利)",
+      "starts": 1,
+      "wins": 0
+    },
+    "2024106655": {
+      "rank": 67,
+      "sex_rank": 43,
       "score": 20,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024105811": {
-      "rank": 64,
-      "sex_rank": 41,
+      "rank": 67,
+      "sex_rank": 43,
       "score": 20,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106063": {
-      "rank": 64,
-      "sex_rank": 41,
+      "rank": 67,
+      "sex_rank": 43,
       "score": 20,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106187": {
-      "rank": 64,
-      "sex_rank": 24,
+      "rank": 67,
+      "sex_rank": 25,
       "score": 20,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
-    "2024106622": {
-      "rank": 64,
-      "sex_rank": 41,
+    "2024106160": {
+      "rank": 67,
+      "sex_rank": 43,
       "score": 20,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106180": {
-      "rank": 64,
-      "sex_rank": 24,
+      "rank": 67,
+      "sex_rank": 25,
       "score": 20,
       "race_status": "出走済(未勝利)",
       "starts": 3,
       "wins": 0
     },
     "2024106297": {
-      "rank": 64,
-      "sex_rank": 24,
+      "rank": 67,
+      "sex_rank": 25,
       "score": 20,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106665": {
-      "rank": 71,
-      "sex_rank": 27,
+      "rank": 74,
+      "sex_rank": 28,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024107028": {
-      "rank": 71,
-      "sex_rank": 45,
+      "rank": 74,
+      "sex_rank": 47,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106316": {
-      "rank": 71,
-      "sex_rank": 27,
+      "rank": 74,
+      "sex_rank": 28,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 2,
       "wins": 1
     },
     "2024106323": {
-      "rank": 71,
-      "sex_rank": 45,
+      "rank": 74,
+      "sex_rank": 47,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106531": {
-      "rank": 71,
-      "sex_rank": 45,
+      "rank": 74,
+      "sex_rank": 47,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106645": {
-      "rank": 71,
-      "sex_rank": 45,
+      "rank": 74,
+      "sex_rank": 47,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106312": {
-      "rank": 71,
-      "sex_rank": 45,
+      "rank": 74,
+      "sex_rank": 47,
       "score": 18,
       "race_status": "新馬・未勝利勝馬",
       "starts": 1,
       "wins": 1
     },
     "2024106292": {
-      "rank": 71,
-      "sex_rank": 27,
+      "rank": 74,
+      "sex_rank": 28,
       "score": 18,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106115": {
-      "rank": 71,
-      "sex_rank": 27,
+      "rank": 74,
+      "sex_rank": 28,
       "score": 18,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106363": {
-      "rank": 71,
-      "sex_rank": 27,
+      "rank": 74,
+      "sex_rank": 28,
       "score": 18,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106441": {
-      "rank": 81,
-      "sex_rank": 50,
-      "score": 17,
-      "race_status": "未出走",
-      "starts": 0,
-      "wins": 0
-    },
-    "2024106524": {
-      "rank": 81,
-      "sex_rank": 50,
+      "rank": 84,
+      "sex_rank": 52,
       "score": 17,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106675": {
-      "rank": 81,
-      "sex_rank": 50,
+      "rank": 84,
+      "sex_rank": 52,
       "score": 17,
       "race_status": "出走済(未勝利)",
       "starts": 1,
       "wins": 0
     },
     "2024106605": {
-      "rank": 84,
-      "sex_rank": 32,
+      "rank": 86,
+      "sex_rank": 33,
       "score": 16,
       "race_status": "出走済(未勝利)",
       "starts": 2,
       "wins": 0
     },
-    "2024106160": {
-      "rank": 85,
-      "sex_rank": 53,
+    "2024106714": {
+      "rank": 87,
+      "sex_rank": 54,
       "score": 14,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
-    "2024106714": {
-      "rank": 85,
-      "sex_rank": 53,
-      "score": 14,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
     "2024106105": {
-      "rank": 85,
-      "sex_rank": 53,
+      "rank": 87,
+      "sex_rank": 54,
       "score": 14,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106748": {
-      "rank": 85,
-      "sex_rank": 53,
+      "rank": 87,
+      "sex_rank": 54,
       "score": 14,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024107108": {
-      "rank": 85,
-      "sex_rank": 33,
+      "rank": 87,
+      "sex_rank": 34,
       "score": 14,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
+      "race_status": "未出走",
+      "starts": 0,
+      "wins": 0
     },
     "2024106456": {
-      "rank": 85,
-      "sex_rank": 53,
+      "rank": 87,
+      "sex_rank": 54,
       "score": 14,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106547": {
-      "rank": 85,
-      "sex_rank": 33,
-      "score": 14,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
-    "2024105986": {
-      "rank": 85,
-      "sex_rank": 53,
-      "score": 14,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
-    "2024106519": {
-      "rank": 85,
-      "sex_rank": 53,
+      "rank": 87,
+      "sex_rank": 34,
       "score": 14,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
+    "2024105986": {
+      "rank": 87,
+      "sex_rank": 54,
+      "score": 14,
+      "race_status": "未出走",
+      "starts": 0,
+      "wins": 0
+    },
+    "2024106519": {
+      "rank": 87,
+      "sex_rank": 54,
+      "score": 14,
+      "race_status": "未出走",
+      "starts": 0,
+      "wins": 0
+    },
+    "2024106925": {
+      "rank": 87,
+      "sex_rank": 34,
+      "score": 14,
+      "race_status": "出走済(未勝利)",
+      "starts": 2,
+      "wins": 0
+    },
+    "2024106005": {
+      "rank": 96,
+      "sex_rank": 37,
+      "score": 13,
+      "race_status": "出走済(未勝利)",
+      "starts": 2,
+      "wins": 0
+    },
     "2024106381": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106211": {
-      "rank": 94,
+      "rank": 97,
       "sex_rank": 60,
       "score": 12,
       "race_status": "未出走",
@@ -5885,7 +5909,7 @@
       "wins": 0
     },
     "2024110004": {
-      "rank": 94,
+      "rank": 97,
       "sex_rank": 60,
       "score": 12,
       "race_status": "未出走",
@@ -5893,23 +5917,23 @@
       "wins": 0
     },
     "2024106366": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106391": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106564": {
-      "rank": 94,
+      "rank": 97,
       "sex_rank": 60,
       "score": 12,
       "race_status": "未出走",
@@ -5917,79 +5941,71 @@
       "wins": 0
     },
     "2024106523": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106330": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106428": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
     "2024106486": {
-      "rank": 94,
-      "sex_rank": 35,
+      "rank": 97,
+      "sex_rank": 38,
       "score": 12,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
     },
+    "2024106611": {
+      "rank": 97,
+      "sex_rank": 38,
+      "score": 12,
+      "race_status": "出走済(未勝利)",
+      "starts": 1,
+      "wins": 0
+    },
     "2024106217": {
-      "rank": 104,
-      "sex_rank": 42,
+      "rank": 108,
+      "sex_rank": 46,
       "score": 10,
       "race_status": "未出走",
       "starts": 0,
       "wins": 0
-    },
-    "2024106925": {
-      "rank": 104,
-      "sex_rank": 42,
-      "score": 10,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
-    "2024106005": {
-      "rank": 104,
-      "sex_rank": 42,
-      "score": 10,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
     },
     "2024106121": {
-      "rank": 107,
-      "sex_rank": 45,
-      "score": 6,
-      "race_status": "未出走",
-      "starts": 0,
+      "rank": 108,
+      "sex_rank": 46,
+      "score": 10,
+      "race_status": "出走済(未勝利)",
+      "starts": 1,
       "wins": 0
     },
-    "2024106378": {
-      "rank": 107,
-      "sex_rank": 45,
-      "score": 6,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
+    "2024106440": {
+      "rank": 108,
+      "sex_rank": 46,
+      "score": 10,
+      "race_status": "出走済(未勝利)",
+      "starts": 1,
+      "wins": 0
     },
     "2024106667": {
-      "rank": 107,
+      "rank": 111,
       "sex_rank": 63,
       "score": 6,
       "race_status": "未出走",
@@ -5997,39 +6013,23 @@
       "wins": 0
     },
     "2024106311": {
-      "rank": 107,
-      "sex_rank": 45,
+      "rank": 111,
+      "sex_rank": 49,
       "score": 6,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
-    "2024106440": {
-      "rank": 107,
-      "sex_rank": 45,
-      "score": 6,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
+      "race_status": "未出走",
+      "starts": 0,
+      "wins": 0
     },
     "2024106116": {
-      "rank": 107,
-      "sex_rank": 45,
+      "rank": 111,
+      "sex_rank": 49,
       "score": 6,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
-    },
-    "2024106611": {
-      "rank": 107,
-      "sex_rank": 45,
-      "score": 6,
-      "race_status": "未調査",
-      "starts": null,
-      "wins": null
+      "race_status": "未出走",
+      "starts": 0,
+      "wins": 0
     },
     "2024106720": {
-      "rank": 107,
+      "rank": 111,
       "sex_rank": 63,
       "score": 6,
       "race_status": "未出走",

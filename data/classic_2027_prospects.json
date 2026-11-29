@@ -205,7 +205,7 @@
     "race_status": "出走済(未勝利)",
     "starts": 3,
     "wins": 0,
-    "major_results": "京都未勝利(芝1800)2着など"
+    "major_results": "京都未勝利(芝1800)2着・3着"
   },
   {
     "netkeiba_id": "2024106649",
@@ -358,10 +358,10 @@
     "pedigree_note": "2024年セレクトセール当歳8位(税抜2.1億円)。高松宮記念・スプリンターズSに勝ったピクシーナイトの半弟",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106524/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未出走",
-    "starts": 0,
+    "race_status": "出走済(未勝利)",
+    "starts": 1,
     "wins": 0,
-    "major_results": "未出走(11月中旬以降デビュー予定)"
+    "major_results": "2歳新馬出走"
   },
   {
     "netkeiba_id": "2024106438",
@@ -462,10 +462,10 @@
     "pedigree_note": "2025年セレクトセール1歳(税抜1.9億円/税込2.09億円)。母は豪G1馬、木村哲也厩舎管理",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106160/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未出走",
-    "starts": 0,
+    "race_status": "出走済(未勝利)",
+    "starts": 1,
     "wins": 0,
-    "major_results": "未出走(入厩・調整中)"
+    "major_results": "2026年11月東京新馬(芝2000)2着"
   },
   {
     "netkeiba_id": "2024106622",
@@ -489,9 +489,9 @@
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106622/",
     "selection_source": "事前評価(血統/価格)",
     "race_status": "出走済(未勝利)",
-    "starts": 1,
+    "starts": 2,
     "wins": 0,
-    "major_results": "2026年11月京都新馬(ダ1800)2着"
+    "major_results": "2026年11月京都未勝利(ダ1800)2着、京都新馬(ダ1800)2着"
   },
   {
     "netkeiba_id": "2024106714",
@@ -514,10 +514,10 @@
     "pedigree_note": "サンデーTC 2025年募集最高額(1.5億円)。安田記念・ヴィクトリアM連覇の名牝ソングラインの全弟",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106714/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走"
   },
   {
     "netkeiba_id": "2024106105",
@@ -696,10 +696,10 @@
     "pedigree_note": "社台TC 2025年募集最高額タイ(1.0億円)。母は英G2ロックフェルS勝ち馬、杉山晴紀厩舎所属",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024105986/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走"
   },
   {
     "netkeiba_id": "2024106519",
@@ -1086,10 +1086,10 @@
     "pedigree_note": "2024年セレクトセール当歳(税抜1.0億円)。母は伊オークス馬でダイアナブライトやサトノグランツを輩出。堀宣行厩舎所属",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024107108/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走"
   },
   {
     "netkeiba_id": "2024106164",
@@ -1190,10 +1190,10 @@
     "pedigree_note": "サンデーTC募集1.0億円。母は米G1フラワーボウルS勝ち馬",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106547/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走"
   },
   {
     "netkeiba_id": "2024106292",
@@ -1398,10 +1398,10 @@
     "pedigree_note": "秋華賞馬アカイトリノムスメの初仔、祖母は三冠牝馬アパパネ。金子真人HD結晶の母系",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106116/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走"
   },
   {
     "netkeiba_id": "2024106121",
@@ -1424,10 +1424,10 @@
     "pedigree_note": "阪神JF覇者アスコリピチェーノの半妹。祖母リッスンから繋がるノーザンファーム屈指の活躍牝系",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106121/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未出走",
-    "starts": 0,
+    "race_status": "出走済(未勝利)",
+    "starts": 1,
     "wins": 0,
-    "major_results": "未出走(栗東入厩・調整中)"
+    "major_results": "2026年11月京都新馬(芝1800)7着"
   },
   {
     "netkeiba_id": "2024106618",
@@ -1684,10 +1684,10 @@
     "pedigree_note": "G1サラブレッドクラブ募集4,000万円。母は英G3プリンセスエリザベスS勝ち馬、田中博康厩舎所属",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106925/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "出走済(未勝利)",
+    "starts": 2,
+    "wins": 0,
+    "major_results": "2歳新馬・未勝利出走"
   },
   {
     "netkeiba_id": "2024106378",
@@ -1709,11 +1709,11 @@
     "selection_category": "名門シーザリオ牝系・新種牡馬",
     "pedigree_note": "祖母は日米オークス馬でエピファネイア・サートゥルナーリア・リオンディーズを生んだ名牝シーザリオ",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106378/",
-    "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "selection_source": "両方(事前+戦績)",
+    "race_status": "重賞・OP好走",
+    "starts": 3,
+    "wins": 1,
+    "major_results": "2026年函館2歳S(G3)2着、函館新馬(芝1200)1着、ファンタジーS(G3)5着"
   },
   {
     "netkeiba_id": "2024106311",
@@ -1736,10 +1736,10 @@
     "pedigree_note": "半兄に青葉賞2着ヘデントール。池江泰寿厩舎×キャロットの注目牝馬",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106311/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "未出走",
+    "starts": 0,
+    "wins": 0,
+    "major_results": "未出走(ゲート合格済・調整中)"
   },
   {
     "netkeiba_id": "2024106440",
@@ -1762,10 +1762,10 @@
     "pedigree_note": "母はクイーン賞勝ち馬、祖母は伊オークス馬チェリーコレクト。高野友和厩舎所属",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106440/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "出走済(未勝利)",
+    "starts": 1,
+    "wins": 0,
+    "major_results": "2026年10月新潟新馬(芝1400)9着"
   },
   {
     "netkeiba_id": "2024106611",
@@ -1788,10 +1788,10 @@
     "pedigree_note": "半姉に凱旋門賞4着・宝塚記念2着のスルーセブンシーズや紫苑S勝ち馬パッシングスルー。姉と同じ尾関厩舎",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106611/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "出走済(未勝利)",
+    "starts": 1,
+    "wins": 0,
+    "major_results": "2026年10月東京新馬(芝2000)2着"
   },
   {
     "netkeiba_id": "2024106005",
@@ -1814,10 +1814,10 @@
     "pedigree_note": "母の半弟に皐月賞馬ソールオリエンスやヴァンドギャルド。父にソールオリエンスと同じキタサンブラックを迎えた3/4同血配合",
     "netkeiba_url": "https://db.netkeiba.com/horse/2024106005/",
     "selection_source": "事前評価(血統/価格)",
-    "race_status": "未調査",
-    "starts": null,
-    "wins": null,
-    "major_results": ""
+    "race_status": "出走済(未勝利)",
+    "starts": 2,
+    "wins": 0,
+    "major_results": "2026年11月福島新馬(芝1200)3着、福島未勝利4着"
   },
   {
     "netkeiba_id": "2024107032",

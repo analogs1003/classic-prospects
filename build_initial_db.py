@@ -1487,6 +1487,13 @@ HORSES = [
 
 # ==================== 既存馬の戦績アップデート (2026年11月8日時点) ====================
 RACE_UPDATES = {
+    "2024106378": {
+        "selection_source": "両方(事前+戦績)",
+        "race_status": "重賞・OP好走",
+        "starts": 3,
+        "wins": 1,
+        "major_results": "2026年函館2歳S(G3)2着、函館新馬(芝1200)1着、ファンタジーS(G3)5着"
+    },
     # --- 事前評価 + 戦績評価の両立組（重賞・新馬・未勝利勝ち） ---
     "2024106438": {
         "selection_source": "両方(事前+戦績)",
@@ -1596,12 +1603,12 @@ RACE_UPDATES = {
     # --- 出走済（未勝利） ---
     "2024106422": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年10月京都新馬(芝2000)3着"},
     "2024106313": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月京都新馬(芝2000)3着"},
-    "2024106624": {"race_status": "出走済(未勝利)", "starts": 3, "wins": 0, "major_results": "京都未勝利(芝1800)2着など"},
+    "2024106624": {"race_status": "出走済(未勝利)", "starts": 3, "wins": 0, "major_results": "京都未勝利(芝1800)2着・3着"},
     "2024106558": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年8月札幌新馬(芝1800)4着"},
     "2024106368": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "阪神新馬4着、未勝利4着"},
     "2024105897": {"race_status": "出走済(未勝利)", "starts": 3, "wins": 0, "major_results": "京都未勝利(芝2000)2着、京都新馬3着、東京未勝利4着"},
     "2024106369": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "2026年11月東京未勝利(芝2000)2着、10月東京新馬(芝1800)2着"},
-    "2024106622": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月京都新馬(ダ1800)2着"},
+    "2024106622": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "2026年11月京都未勝利(ダ1800)2着、京都新馬(ダ1800)2着"},
     "2024106675": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年6月福島新馬(芝1800)3着"},
     "2024106187": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年8月中京新馬(芝1600)3着"},
     "2024106180": {"race_status": "出走済(未勝利)", "starts": 3, "wins": 0, "major_results": "2歳未勝利2着など"},
@@ -1609,6 +1616,13 @@ RACE_UPDATES = {
     "2024106115": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年8月札幌新馬(芝1800)2着"},
     "2024106605": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "新潟新馬7着など"},
     "2024106363": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月東京新馬(芝2000)クビ差2着"},
+    "2024106611": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年10月東京新馬(芝2000)2着"},
+    "2024106160": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月東京新馬(芝2000)2着"},
+    "2024106005": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "2026年11月福島新馬(芝1200)3着、福島未勝利4着"},
+    "2024106925": {"race_status": "出走済(未勝利)", "starts": 2, "wins": 0, "major_results": "2歳新馬・未勝利出走"},
+    "2024106524": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2歳新馬出走"},
+    "2024106121": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月京都新馬(芝1800)7着"},
+    "2024106440": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年10月新潟新馬(芝1400)9着"},
     # --- 未出走確認済 ---
     "2024106655": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106496": {
@@ -1621,8 +1635,6 @@ RACE_UPDATES = {
     "2024105811": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(放牧・調整中)"},
     "2024106063": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106441": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(ゲート試験合格済)"},
-    "2024106524": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(11月中旬以降デビュー予定)"},
-    "2024106160": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(入厩・調整中)"},
     "2024106105": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
     "2024106748": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(ゲート試験合格済)"},
     "2024106456": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
@@ -1657,12 +1669,17 @@ RACE_UPDATES = {
     "2024106381": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106366": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(入厩・調整中)"},
     "2024106391": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
-    "2024106121": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(栗東入厩・調整中)"},
     "2024106330": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
     "2024106523": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
     "2024106428": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
     "2024106486": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
     "2024106217": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024106714": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024105986": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024107108": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024106547": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024106116": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走"},
+    "2024106311": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(ゲート合格済・調整中)"},
 }
 
 # ==================== 戦績評価による新規追加馬 (30頭: 牡19頭・牝11頭) ====================
