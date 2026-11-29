@@ -1646,7 +1646,13 @@ RACE_UPDATES = {
         "wins": 1,
         "major_results": "2026年11月京都新馬(芝1800)1着(1:47.8)"
     },
-    "2024106164": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(ゲート試験合格済)"},
+    "2024106164": {
+        "selection_source": "両方(事前+戦績)",
+        "race_status": "新馬・未勝利勝馬",
+        "starts": 1,
+        "wins": 1,
+        "major_results": "2026年11月東京新馬(芝1600)3馬身差1着(1:34.7)"
+    },
     "2024106297": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月東京新馬(芝1600)2着"},
     "2024106381": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106366": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(入厩・調整中)"},
@@ -2781,6 +2787,32 @@ PERFORMANCE_HORSES = [
         "starts": 3,
         "wins": 1,
         "major_results": "2026年京都2歳S(G3)3着、阪神未勝利(芝2000)1着"
+    },
+    {
+        "netkeiba_id": "2024106091",
+        "name": "ティアラード",
+        "foal_name": "レッドマニッシュの2024",
+        "sex": "牝",
+        "birth_year": 2024,
+        "birth_date": "2024-04-12",
+        "coat_color": "黒鹿毛",
+        "sire": "シスキン",
+        "dam": "レッドマニッシュ",
+        "bms": "シンボリクリスエス",
+        "trainer": "小栗実",
+        "training_center": "栗東",
+        "owner": "安原浩司",
+        "breeder": "社台ファーム",
+        "market_type": None,
+        "price_man_yen": None,
+        "selection_category": "1勝クラス勝馬(白菊賞・芝1600m)",
+        "pedigree_note": "シスキン産駒。東京未勝利勝ちに続き、京都芝1600mの白菊賞(1勝クラス)を連勝",
+        "netkeiba_url": "https://db.netkeiba.com/horse/2024106091/",
+        "selection_source": "戦績評価(重賞/OP/新馬)",
+        "race_status": "OP・1勝クラス勝馬",
+        "starts": 4,
+        "wins": 2,
+        "major_results": "2026年白菊賞(1勝・京都芝1600)1着、東京未勝利1着"
     },
 ]
 
