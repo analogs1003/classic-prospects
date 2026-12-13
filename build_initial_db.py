@@ -3319,16 +3319,16 @@ def calculate_score(horse):
     matched_race = False
     for r in races:
         if re.search(r"(?:^|\D)1着", r):
-            if "G1" in r or "GI" in r:
-                perf_pt += 120
-                if any(c in r for c in ("日本ダービー", "オークス", "皐月賞", "桜花賞")):
-                    perf_pt += 20
+            if "G3" in r or "GIII" in r:
+                perf_pt += 55
                 matched_race = True
             elif "G2" in r or "GII" in r:
                 perf_pt += 75
                 matched_race = True
-            elif "G3" in r or "GIII" in r:
-                perf_pt += 55
+            elif "G1" in r or "GI" in r:
+                perf_pt += 120
+                if any(c in r for c in ("日本ダービー", "オークス", "皐月賞", "桜花賞")):
+                    perf_pt += 20
                 matched_race = True
             elif "(L" in r:
                 perf_pt += 39
@@ -3340,14 +3340,14 @@ def calculate_score(horse):
                 perf_pt += 18
                 matched_race = True
         elif re.search(r"(?:^|\D)2着", r):
-            if "G1" in r or "GI" in r:
-                perf_pt += 45
+            if "G3" in r or "GIII" in r:
+                perf_pt += 12
                 matched_race = True
             elif "G2" in r or "GII" in r:
                 perf_pt += 20
                 matched_race = True
-            elif "G3" in r or "GIII" in r:
-                perf_pt += 12
+            elif "G1" in r or "GI" in r:
+                perf_pt += 45
                 matched_race = True
             elif "(L" in r or "(OP" in r or "(1勝" in r:
                 perf_pt += 10
@@ -3356,14 +3356,14 @@ def calculate_score(horse):
                 perf_pt += 6
                 matched_race = True
         elif re.search(r"(?:^|\D)3着", r):
-            if "G1" in r or "GI" in r:
-                perf_pt += 30
+            if "G3" in r or "GIII" in r:
+                perf_pt += 6
                 matched_race = True
             elif "G2" in r or "GII" in r:
                 perf_pt += 10
                 matched_race = True
-            elif "G3" in r or "GIII" in r:
-                perf_pt += 6
+            elif "G1" in r or "GI" in r:
+                perf_pt += 30
                 matched_race = True
             elif "新馬" in r or "未勝利" in r:
                 perf_pt += 3

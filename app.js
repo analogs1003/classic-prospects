@@ -74,7 +74,11 @@
     for (const seg of segments) {
       if (/(?:^|\D)1着/.test(seg)) {
         parsedAny = true;
-        if (seg.includes("G1") || seg.includes("GI")) {
+        if (seg.includes("G3") || seg.includes("GIII")) {
+          perfPt += 55;
+        } else if (seg.includes("G2") || seg.includes("GII")) {
+          perfPt += 75;
+        } else if (seg.includes("G1") || seg.includes("GI")) {
           perfPt += 120;
           if (
             seg.includes("日本ダービー") ||
@@ -84,10 +88,6 @@
           ) {
             perfPt += 20;
           }
-        } else if (seg.includes("G2") || seg.includes("GII")) {
-          perfPt += 75;
-        } else if (seg.includes("G3") || seg.includes("GIII")) {
-          perfPt += 55;
         } else if (seg.includes("(L")) {
           perfPt += 39;
         } else if (
@@ -103,12 +103,12 @@
         }
       } else if (/(?:^|\D)2着/.test(seg)) {
         parsedAny = true;
-        if (seg.includes("G1") || seg.includes("GI")) {
-          perfPt += 45;
+        if (seg.includes("G3") || seg.includes("GIII")) {
+          perfPt += 12;
         } else if (seg.includes("G2") || seg.includes("GII")) {
           perfPt += 20;
-        } else if (seg.includes("G3") || seg.includes("GIII")) {
-          perfPt += 12;
+        } else if (seg.includes("G1") || seg.includes("GI")) {
+          perfPt += 45;
         } else if (
           seg.includes("(L") ||
           seg.includes("(OP") ||
@@ -122,12 +122,12 @@
         }
       } else if (/(?:^|\D)3着/.test(seg)) {
         parsedAny = true;
-        if (seg.includes("G1") || seg.includes("GI")) {
-          perfPt += 30;
+        if (seg.includes("G3") || seg.includes("GIII")) {
+          perfPt += 6;
         } else if (seg.includes("G2") || seg.includes("GII")) {
           perfPt += 10;
-        } else if (seg.includes("G3") || seg.includes("GIII")) {
-          perfPt += 6;
+        } else if (seg.includes("G1") || seg.includes("GI")) {
+          perfPt += 30;
         } else if (seg.includes("新馬") || seg.includes("未勝利")) {
           perfPt += 3;
         } else {

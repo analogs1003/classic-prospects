@@ -94,13 +94,13 @@ def validate_horse_record(h: dict, expected_birth_year: int | None = None, prefi
     elif status in {"重賞勝馬", "OP・1勝クラス勝馬", "新馬・未勝利勝馬"}:
         if (wins or 0) <= 0:
             errors.append(f"[{label}] race_status={status!r} なのに wins={wins!r}")
-        if "1着" not in results:
+        if not re.search(r"(?:^|\D)1着", results):
             warnings.append(f"[{label}] race_status={status!r} ですが major_results に '1着' の記載がありません: {results!r}")
 
     if status == "重賞勝馬":
         segments = [s.strip() for s in results.split("、") if s.strip()]
         has_graded_win = any(
-            "1着" in seg and any(g in seg for g in ("G1", "GI", "G2", "GII", "G3", "GIII", "Jpn"))
+            re.search(r"(?:^|\D)1着", seg) and any(g in seg for g in ("G1", "GI", "G2", "GII", "G3", "GIII", "Jpn"))
             for seg in segments
         )
         if not has_graded_win:
@@ -108,7 +108,7 @@ def validate_horse_record(h: dict, expected_birth_year: int | None = None, prefi
 
     # 4. 勝利数と major_results 内 '1着' 記載数のチェック（スコア計算の網羅確認）
     if wins is not None and wins >= 2:
-        win_segs = sum(1 for seg in results.split("、") if "1着" in seg)
+        win_segs = sum(1 for seg in results.split("、") if re.search(r"(?:^|\D)1着", seg))
         if win_segs < wins:
             warnings.append(
                 f"[{label}] wins={wins} ですが major_results 内の '1着' 記載が {win_segs} 件です（未勝利/新馬の1着記載漏れでスコア差が出る可能性）: {results!r}"

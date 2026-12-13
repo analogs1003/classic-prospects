@@ -3,7 +3,7 @@ window.CLASSIC_GENERATIONS["2027"] = {
   "generation_id": "2027",
   "season_label": "2027クラシック世代（現2歳・2024年産）",
   "period_label": "〜2027年 日本ダービー・オークスまで",
-  "updated_at": "2026-12-14 02:04",
+  "updated_at": "2026-12-14 02:07",
   "horses": [
     {
       "netkeiba_id": "2024106655",
