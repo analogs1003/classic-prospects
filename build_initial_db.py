@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import re
 import sqlite3
 from datetime import datetime
 from pathlib import Path
@@ -3317,7 +3318,7 @@ def calculate_score(horse):
     races = [r.strip() for r in results.split("、") if r.strip()]
     matched_race = False
     for r in races:
-        if "1着" in r:
+        if re.search(r"(?:^|\D)1着", r):
             if "G1" in r or "GI" in r:
                 perf_pt += 120
                 if any(c in r for c in ("日本ダービー", "オークス", "皐月賞", "桜花賞")):
@@ -3338,7 +3339,7 @@ def calculate_score(horse):
             elif "新馬" in r or "未勝利" in r:
                 perf_pt += 18
                 matched_race = True
-        elif "2着" in r:
+        elif re.search(r"(?:^|\D)2着", r):
             if "G1" in r or "GI" in r:
                 perf_pt += 45
                 matched_race = True
@@ -3354,7 +3355,7 @@ def calculate_score(horse):
             elif "新馬" in r or "未勝利" in r:
                 perf_pt += 6
                 matched_race = True
-        elif "3着" in r:
+        elif re.search(r"(?:^|\D)3着", r):
             if "G1" in r or "GI" in r:
                 perf_pt += 30
                 matched_race = True

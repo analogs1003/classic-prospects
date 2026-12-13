@@ -72,7 +72,7 @@
     let parsedAny = false;
 
     for (const seg of segments) {
-      if (seg.includes("1着")) {
+      if (/(?:^|\D)1着/.test(seg)) {
         parsedAny = true;
         if (seg.includes("G1") || seg.includes("GI")) {
           perfPt += 120;
@@ -101,7 +101,7 @@
         } else {
           perfPt += 18;
         }
-      } else if (seg.includes("2着")) {
+      } else if (/(?:^|\D)2着/.test(seg)) {
         parsedAny = true;
         if (seg.includes("G1") || seg.includes("GI")) {
           perfPt += 45;
@@ -120,7 +120,7 @@
         } else {
           perfPt += 5;
         }
-      } else if (seg.includes("3着")) {
+      } else if (/(?:^|\D)3着/.test(seg)) {
         parsedAny = true;
         if (seg.includes("G1") || seg.includes("GI")) {
           perfPt += 30;
