@@ -1499,9 +1499,9 @@ RACE_UPDATES = {
     "2024106438": {
         "selection_source": "両方(事前+戦績)",
         "race_status": "重賞勝馬",
-        "starts": 3,
+        "starts": 4,
         "wins": 2,
-        "major_results": "2026年東京スポーツ杯2歳S(G2)2着、札幌2歳S(G3・札幌芝1800)1着、函館新馬(芝1800)1着"
+        "major_results": "2026年東京スポーツ杯2歳S(G2)2着、札幌2歳S(G3・札幌芝1800)1着、ホープフルS(G1)4着、函館新馬(芝1800)1着"
     },
     "2024106287": {
         "selection_source": "両方(事前+戦績)",
@@ -1520,9 +1520,9 @@ RACE_UPDATES = {
     "2024104321": {
         "selection_source": "両方(事前+戦績)",
         "race_status": "新馬・未勝利勝馬",
-        "starts": 1,
+        "starts": 2,
         "wins": 1,
-        "major_results": "2026年10月京都新馬(芝1800)1着"
+        "major_results": "2026年10月京都新馬(芝1800)1着、ホープフルS(G1)11着"
     },
     "2024106649": {
         "selection_source": "両方(事前+戦績)",
@@ -1602,7 +1602,13 @@ RACE_UPDATES = {
         "major_results": "未勝利1着、萩S(L)出走"
     },
     # --- 出走済（未勝利） ---
-    "2024106422": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年10月京都新馬(芝2000)3着"},
+    "2024106422": {
+        "selection_source": "両方(事前+戦績)",
+        "race_status": "新馬・未勝利勝馬",
+        "starts": 2,
+        "wins": 1,
+        "major_results": "2026年12月阪神未勝利(芝1800)1着、10月京都新馬(芝2000)3着"
+    },
     "2024106313": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年11月京都新馬(芝2000)3着"},
     "2024106624": {"race_status": "出走済(未勝利)", "starts": 4, "wins": 0, "major_results": "2026年12月中京未勝利(芝1600)3着、京都未勝利(芝1800)2着・3着"},
     "2024106558": {"race_status": "出走済(未勝利)", "starts": 1, "wins": 0, "major_results": "2026年8月札幌新馬(芝1800)4着"},
@@ -1628,10 +1634,10 @@ RACE_UPDATES = {
     "2024106655": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106496": {
         "selection_source": "両方(事前+戦績)",
-        "race_status": "新馬・未勝利勝馬",
-        "starts": 1,
+        "race_status": "重賞・OP好走",
+        "starts": 2,
         "wins": 1,
-        "major_results": "2026年11月京都新馬(芝2000)2馬身半差1着(1:59.6)"
+        "major_results": "2026年ホープフルS(G1)5着、11月京都新馬(芝2000)2馬身半差1着(1:59.6)"
     },
     "2024105811": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(放牧・調整中)"},
     "2024106063": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
@@ -1650,7 +1656,13 @@ RACE_UPDATES = {
     },
     "2024106564": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
     "2024106667": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(調整中)"},
-    "2024106720": {"race_status": "未出走", "starts": 0, "wins": 0, "major_results": "未出走(栗東入厩・調整中)"},
+    "2024106720": {
+        "selection_source": "両方(事前+戦績)",
+        "race_status": "出走済(未勝利)",
+        "starts": 1,
+        "wins": 0,
+        "major_results": "2026年12月中山新馬(芝1600)3着"
+    },
     "2024106488": {
         "selection_source": "両方(事前+戦績)",
         "race_status": "新馬・未勝利勝馬",
@@ -1772,9 +1784,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024105444/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "重賞勝馬",
-        "starts": 2,
+        "starts": 3,
         "wins": 2,
-        "major_results": "2026年サウジアラビアRC(G3・東京芝1600)1着、新馬1着"
+        "major_results": "2026年ホープフルS(G1)2着、サウジアラビアRC(G3・東京芝1600)1着、新馬1着"
     },
     {
         "netkeiba_id": "2024105780",
@@ -1798,9 +1810,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024105780/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "OP・1勝クラス勝馬",
-        "starts": 4,
+        "starts": 5,
         "wins": 2,
-        "major_results": "2026年アイビーS(L・東京芝1800)1着、未勝利1着"
+        "major_results": "2026年アイビーS(L・東京芝1800)1着、ホープフルS(G1)8着、未勝利1着"
     },
     {
         "netkeiba_id": "2024104442",
@@ -1845,14 +1857,14 @@ PERFORMANCE_HORSES = [
         "breeder": "ノーザンファーム",
         "market_type": None,
         "price_man_yen": None,
-        "selection_category": "OP勝馬・無敗2連勝(芝2000m)",
-        "pedigree_note": "皐月賞と同舞台の中山芝2000m・芙蓉S(OP)を制し無敗2連勝",
+        "selection_category": "G1覇者(ホープフルS)・無敗3連勝",
+        "pedigree_note": "皐月賞と同舞台の中山芝2000m・芙蓉S(OP)からホープフルS(G1)を制覇。エフフォーリア産駒初のG1馬",
         "netkeiba_url": "https://db.netkeiba.com/horse/2024106264/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
-        "race_status": "OP・1勝クラス勝馬",
-        "starts": 2,
-        "wins": 2,
-        "major_results": "2026年芙蓉S(OP・中山芝2000)1着、新馬1着"
+        "race_status": "重賞勝馬",
+        "starts": 3,
+        "wins": 3,
+        "major_results": "2026年ホープフルS(G1・中山芝2000)1着、芙蓉S(OP・中山芝2000)1着、新馬1着"
     },
     {
         "netkeiba_id": "2024101722",
@@ -1902,9 +1914,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024106399/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "OP・1勝クラス勝馬",
-        "starts": 2,
+        "starts": 3,
         "wins": 2,
-        "major_results": "2026年コスモス賞(OP・札幌芝1800)1着、新馬1着"
+        "major_results": "2026年コスモス賞(OP・札幌芝1800)1着、ホープフルS(G1)14着、新馬1着"
     },
     {
         "netkeiba_id": "2024100445",
@@ -2710,9 +2722,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024104698/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "重賞勝馬",
-        "starts": 3,
+        "starts": 4,
         "wins": 2,
-        "major_results": "2026年東京スポーツ杯2歳S(G2・東京芝1800)1着、京都未勝利1着"
+        "major_results": "2026年東京スポーツ杯2歳S(G2・東京芝1800)1着、ホープフルS(G1)3着、京都未勝利1着"
     },
     {
         "netkeiba_id": "2024106665",
@@ -2788,9 +2800,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024106455/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "重賞・OP好走",
-        "starts": 2,
+        "starts": 3,
         "wins": 1,
-        "major_results": "2026年京都2歳S(G3)2着、札幌新馬(芝1800)3馬身差1着"
+        "major_results": "2026年京都2歳S(G3)2着、ホープフルS(G1)9着、札幌新馬(芝1800)3馬身差1着"
     },
     {
         "netkeiba_id": "2024107009",
@@ -2814,9 +2826,9 @@ PERFORMANCE_HORSES = [
         "netkeiba_url": "https://db.netkeiba.com/horse/2024107009/",
         "selection_source": "戦績評価(重賞/OP/新馬)",
         "race_status": "重賞・OP好走",
-        "starts": 3,
+        "starts": 4,
         "wins": 1,
-        "major_results": "2026年京都2歳S(G3)3着、阪神未勝利(芝2000)1着"
+        "major_results": "2026年京都2歳S(G3)3着、ホープフルS(G1)7着、阪神未勝利(芝2000)1着"
     },
     {
         "netkeiba_id": "2024106091",
@@ -3389,6 +3401,84 @@ PERFORMANCE_HORSES = [
         "starts": 1,
         "wins": 1,
         "major_results": "2026年12月中山新馬(芝1600)1着(1:38.3)"
+    },
+    {
+        "netkeiba_id": "2024106606",
+        "name": "ウィエダンド",
+        "foal_name": "ポロンナルワの2024",
+        "sex": "牝",
+        "birth_year": 2024,
+        "birth_date": "2024-03-16",
+        "coat_color": "鹿毛",
+        "sire": "シルバーステート",
+        "dam": "ポロンナルワ",
+        "bms": "Rahy",
+        "trainer": "小栗実",
+        "training_center": "栗東",
+        "owner": "フォレストレーシング",
+        "breeder": "ノーザンファーム",
+        "market_type": None,
+        "price_man_yen": None,
+        "selection_category": "1勝クラス勝馬(万両賞・芝1400m)",
+        "pedigree_note": "シルバーステート産駒×ノーザンファーム生産。阪神芝1400mの万両賞(1勝)を逃げ切りで制し2勝目",
+        "netkeiba_url": "https://db.netkeiba.com/horse/2024106606/",
+        "selection_source": "戦績評価(重賞/OP/新馬)",
+        "race_status": "OP・1勝クラス勝馬",
+        "starts": 3,
+        "wins": 2,
+        "major_results": "2026年万両賞(1勝・阪神芝1400)1着、未勝利1着"
+    },
+    {
+        "netkeiba_id": "2024106203",
+        "name": "タイセイ",
+        "foal_name": "ヴィルトゥースの2024",
+        "sex": "牡",
+        "birth_year": 2024,
+        "birth_date": "2024-02-12",
+        "coat_color": "鹿毛",
+        "sire": "ルーラーシップ",
+        "dam": "ヴィルトゥース",
+        "bms": "ディープインパクト",
+        "trainer": "友道康夫",
+        "training_center": "栗東",
+        "owner": "石川達絵",
+        "breeder": "ノーザンファーム",
+        "market_type": "セレクトセール2024(当歳)",
+        "price_man_yen": 4620,
+        "selection_category": "注目新馬勝馬(阪神芝2000m・ジェンティルドンナ近親)",
+        "pedigree_note": "伯母ジェンティルドンナの良血×友道康夫厩舎。阪神芝2000m新馬を1番人気で勝利",
+        "netkeiba_url": "https://db.netkeiba.com/horse/2024106203/",
+        "selection_source": "戦績評価(重賞/OP/新馬)",
+        "race_status": "新馬・未勝利勝馬",
+        "starts": 1,
+        "wins": 1,
+        "major_results": "2026年12月阪神新馬(芝2000)1着(2:04.3)"
+    },
+    {
+        "netkeiba_id": "2024108358",
+        "name": "ナイトアメジスト",
+        "foal_name": "Legcutの2024",
+        "sex": "牝",
+        "birth_year": 2024,
+        "birth_date": "2024-09-13",
+        "coat_color": "鹿毛",
+        "sire": "Nicconi",
+        "dam": "Legcut",
+        "bms": "Danerich",
+        "trainer": "伊藤大士",
+        "training_center": "美浦",
+        "owner": "ビッグレッドファーム",
+        "breeder": "Shadow Hill Thoroughbreds",
+        "market_type": None,
+        "price_man_yen": None,
+        "selection_category": "注目新馬勝馬(中山芝1600m・豪州産)",
+        "pedigree_note": "南半球9月生まれの豪州産馬。中山芝1600m新馬を逃げ切り、Nicconi産駒のJRA初勝利",
+        "netkeiba_url": "https://db.netkeiba.com/horse/2024108358/",
+        "selection_source": "戦績評価(重賞/OP/新馬)",
+        "race_status": "新馬・未勝利勝馬",
+        "starts": 1,
+        "wins": 1,
+        "major_results": "2026年12月中山新馬(芝1600)1着"
     },
 ]
 
